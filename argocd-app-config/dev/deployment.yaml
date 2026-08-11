@@ -1,7 +1,7 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: myapp-deployment
+  name: my-dev-app
 spec:
   selector:
     matchLabels:
@@ -13,7 +13,7 @@ spec:
         app: myapp
     spec:
       containers:
-      - name: myapp
-        image: httpd:alpine
-        ports:
-        - containerPort: 80
+        - name: myapp
+          image: nginx:stable-alpine-perl
+          ports:
+            - containerPort: 80
